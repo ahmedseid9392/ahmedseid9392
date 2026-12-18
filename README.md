@@ -5,39 +5,25 @@
   </a>
 </div>
 
-<img width="480" height="360" alt="giphy" src="https://github.com/user-attachments/assets/22ecbd24-9442-4f8d-96d9-ee9e1ad7e10c" />
+<div  > <img width="480" height="360" alt="giphy" align="left" src="https://github.com/user-attachments/assets/22ecbd24-9442-4f8d-96d9-ee9e1ad7e10c" />
 
-
-### About Me
-
-I'm passionate about building modern, responsive, and user-friendly web applications. I focus on frontend architecture while continuously expanding my full-stack engineering skills.
-
-- 💻 Focused on **Frontend & Full-Stack Web Development**
-- ⚛️ Building with the **MERN Stack** (MongoDB, Express.js, React, Node.js)
-- 🏗️ Interested in **Software Architecture, REST APIs, and Database Design**
-- 🎯 Committed to writing clean, maintainable, and scalable code
-- 🌱 Continuously exploring modern web tools and improving my engineering workflow
-
-<br clear="right"/>
-
----
-
-### Tech Stack
-
-**Languages**
+  <div align="right">
+    ---
+    ### Tech Stack
+    **Languages**
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" alt="C"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
 </p>
-
-**Frontend Development**
+    **Frontend Development**
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React"/>
-  
+  <img src="https://devicons.io/devicons/icons/nextjs/nextjs-original.svg" width="40" alt="Next.js"/>
+<img src="https://devicons.io/devicons/icons/tailwindcss/tailwindcss-original.svg" width="40" alt="Tailwind CSS"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" alt="Bootstrap"/>
 </p>
 
@@ -57,7 +43,31 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" alt="Linux"/>
 </p>
 
+
+ </div>
+ 
+</div>
+<br clear="right"/>
 ---
+### About Me
+
+I'm passionate about building modern, responsive, and user-friendly web applications. I focus on frontend architecture while continuously expanding my full-stack engineering skills.
+
+- 💻 Focused on **Frontend & Full-Stack Web Development**
+- ⚛️ Building with the **MERN Stack** (MongoDB, Express.js, React, Node.js)
+- 🏗️ Interested in **Software Architecture, REST APIs, and Database Design**
+- 🎯 Committed to writing clean, maintainable, and scalable code
+- 🌱 Continuously exploring modern web tools and improving my engineering workflow
+
+<br clear="right"/>
+
+---
+
+
+
+
+
+
 <h2 align="center">GitHub Statistics</h2>
 
 <div align="center">
