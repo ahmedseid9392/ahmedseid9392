@@ -5,7 +5,8 @@
   </a>
 </div>
 
-<img align="right" alt="Coding Animation" width="320" src="https://giphy.com" />
+<img width="480" height="360" alt="giphy" src="https://github.com/user-attachments/assets/22ecbd24-9442-4f8d-96d9-ee9e1ad7e10c" />
+
 
 ### About Me
 
