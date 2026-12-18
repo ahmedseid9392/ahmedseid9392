@@ -8,7 +8,7 @@
 <div  > <img width="480" height="360" alt="giphy" align="left" src="https://github.com/user-attachments/assets/22ecbd24-9442-4f8d-96d9-ee9e1ad7e10c" />
 
   <div align="right">
-    ---
+    
     ### Tech Stack
     **Languages**
 <p>
@@ -22,8 +22,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React"/>
-  <img src="https://devicons.io/devicons/icons/nextjs/nextjs-original.svg" width="40" alt="Next.js"/>
-<img src="https://devicons.io/devicons/icons/tailwindcss/tailwindcss-original.svg" width="40" alt="Tailwind CSS"/>
+    <img src="https://jsdelivr.net" width="38" alt="Next.js"/>
+        <img src="https://jsdelivr.net" width="38" alt="Tailwind CSS"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" alt="Bootstrap"/>
 </p>
 
@@ -48,7 +48,8 @@
  
 </div>
 <br clear="right"/>
----
+
+
 ### About Me
 
 I'm passionate about building modern, responsive, and user-friendly web applications. I focus on frontend architecture while continuously expanding my full-stack engineering skills.
@@ -59,16 +60,9 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 - 🎯 Committed to writing clean, maintainable, and scalable code
 - 🌱 Continuously exploring modern web tools and improving my engineering workflow
 
-<br clear="right"/>
-
 ---
 
-
-
-
-
-
-<h2 align="center">GitHub Statistics</h2>
+<h3 align="center">GitHub Statistics</h3>
 
 <div align="center">
   <img
@@ -76,7 +70,6 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
     src="https://github-readme-stats.vercel.app/api?username=ahmedseid9392&show_icons=true&theme=tokyonight&hide_border=true"
     alt="GitHub Stats"
   />
-
   <img
     height="165"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedseid9392&layout=compact&theme=tokyonight&hide_border=true"
@@ -84,20 +77,23 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
   />
 </div>
 
+---
+
 ### Connect With Me
 
-<a href="https://ahmedseiddev.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
 <p>
+  <a href="https://ahmedseiddev.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="mailto:ahmedseid4451@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-
   <a href="https://www.linkedin.com/in/ahmed-seid4451/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
+
+---
 
 <p align="center">
   <em>Building, learning, and improving — one project at a time.</em>
